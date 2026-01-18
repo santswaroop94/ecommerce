@@ -103,7 +103,7 @@ class StripePaymentController extends Controller
             //stripe pay
             $payment_method_id = $request->payment_info['paymentMethod']['id'];
 
-            Stripe\Stripe::setApiKey('');
+            //Stripe\Stripe::setApiKey('');
 
 
             if ($total_payable != $request->total_payable) {
